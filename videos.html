@@ -1,0 +1,114 @@
+<!DOCTYPE HTML>
+<!--
+	Lens by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Videos - Mandi Anderson</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="icon" href="images/favicon.png">
+		<link rel="stylesheet" href="assets/css/video-styles.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload-0 is-preload-1 is-preload-2">
+
+		<!-- Main -->
+			<div id="main">
+
+				<!-- Header -->
+					<header id="header">
+						<h1>Mandi Anderson</h1>
+						<ul class="icons">
+							<li><a class="about-link"><span class="label">About</span></a></li>
+                            <li><a href="index.html" class="label"><span class="label">Photos</span></a></li>
+							<li><a href="photo-story.html" class="videos-link"><span class="label">Photo Story</span></a></li>
+							<li><a href="videos.html" class="videos-link" style="color:#5F8575; font-weight: bold;"><span class="label">Videos</span></a></li>
+							<li><a href="mailto:ava6273@psu.edu" class="icon fa-envelope"><span class="label">Email</span></a></li>
+						</ul>
+					</header>
+
+				<!-- Thumbnail -->
+
+                    <section id="thumbnails">
+						<article>
+							<a class="thumbnail" href="videos/WhoYouAdmire.mp4" data-type="embed" data-poster="images/thumbs/Wayne-thumb.jpg" data-position="center">
+								<img src="images/thumbs/Wayne-thumb.jpg"/>
+                                <span class="thumb-title">Who I Admire - Wayne H. Smith</span>
+							</a>
+							<h2>Who I Admire - Wayne H. Smith</h2>
+						</article>
+						<article>
+							<a class="thumbnail" href="videos/PersonAndTheirSound.mp4" data-type="embed" data-poster="images/thumbs/AJ-thumb.jpg" data-position="center">
+								<img src="images/thumbs/AJ-thumb.jpg"/>
+                                <span class="thumb-title">A Person and Their Sound - AJ Gere</span>
+							</a>
+							<h2>A Person and Their Sound - AJ Gere</h2>
+						</article>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<ul class="copyright">
+							<li>&copy; Mandi Anderson</li><li>Design: <a href="http://html5up.net">HTML5 UP</a>.</li>
+						</ul>
+					</footer>
+			</div>
+
+		<!-- Viewer Area -->
+			<div id="viewer">
+				<div class="inner">
+					<div id="custom-profile-pane" class="profile-content">
+						<div class="profile-card">
+							<a href="#" class="close-profile">&times;</a>
+							<img src="images/fulls/Selfie.jpeg" alt="Mandi Anderson" class="profile-avatar" />
+							<div class="profile-info">
+								<h2>About Me</h2>
+								<p style="text-align: justify;">Hi! I'm Mandi, a Digital Multimedia Design student at Penn State World Campus. I am currently located in the beautiful Finger Lakes region of upstate New York.</p>
+								<p>Feel free to browse my portfolio on the right, or get in touch via email to collaborate on your next project!</p>
+								<ul class="profile-links">
+									<li><a href="mailto:ava6273@psu.edu" class="button small">Shoot Me an E-Mail</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+
+			<script>
+				$(document).ready(function() {
+					$('#custom-profile-pane').hide();
+					$('#viewer .toggle, #viewer .nav-previous, #viewer .nav-next').show();
+
+					$('.about-link').on('click', function(e) {
+						e.preventDefault();
+						$('#custom-profile-pane').fadeIn(300);
+						$('#viewer .toggle, #viewer .nav-previous, #viewer .nav-next').hide();
+					});
+
+					$('.close-profile').on('click', function(e) {
+						e.preventDefault();
+						$('#custom-profile-pane').fadeOut(300);
+						$('#viewer .toggle, #viewer .nav-previous, #viewer .nav-next').show();
+					});
+
+					$('#custom-profile-pane').on('click', function(e) {
+						if (e.target.id === 'custom-profile-pane') {
+							$('#custom-profile-pane').fadeOut(300);
+							$('#viewer .toggle, #viewer .nav-previous, #viewer .nav-next').show();
+						}
+					});
+				});
+			</script>
+
+			<script src="assets/js/video-page.js"></script>
+
+	</body>
+</html>
