@@ -302,8 +302,8 @@ var main = (function($) {
 					}).css({
 						position: 'relative',
 						display: 'block',
-						width: '80vw',
-						maxWidth: '960px',
+						width: '100%',
+						maxWidth: '100%',
 						aspectRatio: '16 / 9',
 						height: 'auto',
 						border: '0',
